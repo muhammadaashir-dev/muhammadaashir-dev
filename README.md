@@ -4,7 +4,7 @@
 
 **Computer Science student and Web Developer passionate about building modern digital experiences.**
 
-Creating responsive websites, exploring modern frontend technologies, and turning creative ideas into functional digital experiences.
+
 
 <a href="mailto:aashirdev235@gmail.com"><img src="https://skillicons.dev/icons?i=gmail&theme=dark" height="40" alt="Gmail" title="Email" /></a>&nbsp;
 <a href="https://www.linkedin.com/in/muhammadaashir2/"><img src="https://skillicons.dev/icons?i=linkedin" height="40" alt="LinkedIn" title="LinkedIn" /></a>&nbsp;
