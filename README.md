@@ -1,18 +1,21 @@
 <div align="center">
 
-<img src="./assets/hero-banner.svg" width="100%" alt="Muhammad Aashir, Web Developer and Computer Science Student. Building Modern and Creative Digital Experiences." />
+<img src="./assets/hero-banner.svg" width="100%" alt="Muhammad Aashir, Computer Science Student and Web Developer. HTML, CSS, JavaScript, jQuery, Bootstrap, WordPress." />
 
-<br/>
+**Computer Science student and Web Developer passionate about building modern digital experiences.**
 
-<a href="https://www.novaroxdigital.com/"><img src="https://img.shields.io/badge/Website-novaroxdigital.com-00E5FF?style=for-the-badge&logo=googlechrome&logoColor=00E5FF&labelColor=080D1A" alt="Website" /></a>
-<a href="https://www.linkedin.com/in/muhammadaashir2/"><img src="https://img.shields.io/badge/LinkedIn-Connect-8B5CF6?style=for-the-badge&labelColor=080D1A" alt="LinkedIn" /></a>
-<a href="mailto:aashirdev235@gmail.com"><img src="https://img.shields.io/badge/Email-Say_Hello-21143D?style=for-the-badge&logo=gmail&logoColor=00E5FF&labelColor=080D1A" alt="Email" /></a>
+Creating responsive websites, exploring modern frontend technologies, and turning creative ideas into functional digital experiences.
+
+<a href="mailto:aashirdev235@gmail.com"><img src="./assets/btn-email.svg" height="32" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/muhammadaashir2/"><img src="./assets/btn-linkedin.svg" height="32" alt="LinkedIn" /></a>
+<a href="https://github.com/muhammadaashir-dev"><img src="./assets/btn-github.svg" height="32" alt="GitHub" /></a>
+<a href="https://www.novaroxdigital.com/"><img src="./assets/btn-portfolio.svg" height="32" alt="Portfolio" /></a>
 
 </div>
 
-##  About Me
+## 👨‍💻 About Me
 
-Hey there! I'm **Muhammad Aashir** 
+Hey there! I'm **Muhammad Aashir** 👋
 
 I'm a passionate **Web Developer** and a **Computer Science student at The Islamia University of Bahawalpur**.
 
@@ -20,17 +23,17 @@ I specialize in building modern, responsive, and user-friendly websites. I have 
 
 I believe in writing clean code, creating beautiful user interfaces, solving problems, and continuously improving my development skills.
 
-###  A Little About Me
+### 🚀 A Little About Me
 
--  Currently pursuing Computer Science at The Islamia University of Bahawalpur.
--  Professional identity: Web Developer.
--  Strong command of HTML, CSS, JavaScript, jQuery, and Bootstrap.
--  Interested in WordPress and modern web development.
--  Passionate about creating beautiful and responsive user interfaces.
--  Always exploring new technologies and improving my development skills.
--  Open to collaboration, creative ideas, and exciting development opportunities.
+- 🎓 Currently pursuing Computer Science at The Islamia University of Bahawalpur.
+- 💻 Professional identity: Web Developer.
+- 🌐 Strong command of HTML, CSS, JavaScript, jQuery, and Bootstrap.
+- ⚡ Interested in WordPress and modern web development.
+- 🎨 Passionate about creating beautiful and responsive user interfaces.
+- 🚀 Always exploring new technologies and improving my development skills.
+- 🤝 Open to collaboration, creative ideas, and exciting development opportunities.
 
-###  My Development Philosophy
+### 💻 My Development Philosophy
 
 I believe great websites are built with creativity, clean code, attention to detail, and a user-first mindset.
 
@@ -44,15 +47,15 @@ My goal is to turn ideas into meaningful digital experiences while continuously 
 
 | Service | What it means |
 | :--- | :--- |
-|  **Frontend Web Development** | Interfaces built with HTML5, CSS3, JavaScript and jQuery |
-|  **Responsive Website Development** | Layouts that adapt cleanly to phones, tablets and desktops |
-|  **WordPress Development** | Websites on WordPress that are easy to manage and update |
-|  **Modern UI Development** | Clean, consistent, user-first interface design in code |
-|  **Creative Digital Experiences** | Turning ideas into functional, visually appealing products |
+| 🖥️ **Frontend Web Development** | Interfaces built with HTML5, CSS3, JavaScript and jQuery |
+| 📱 **Responsive Website Development** | Layouts that adapt cleanly to phones, tablets and desktops |
+| 🧩 **WordPress Development** | Websites on WordPress that are easy to manage and update |
+| 🎨 **Modern UI Development** | Clean, consistent, user-first interface design in code |
+| ✨ **Creative Digital Experiences** | Turning ideas into functional, visually appealing products |
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-##  Technology Stack
+## ✦ Technology Stack
 
 <div align="center">
 
@@ -81,7 +84,7 @@ My goal is to turn ideas into meaningful digital experiences while continuously 
 
 <div align="center">
 
-** The showcase is being curated.**
+**🛠️ The showcase is being curated.**
 
 Selected projects will be added here, each with its source code and a short story of how it was built.
 
