@@ -1,15 +1,16 @@
 <div align="center">
 
-<img src="./assets/hero-banner.svg" width="100%" alt="Muhammad Aashir, Computer Science Student and Web Developer. HTML, CSS, JavaScript, jQuery, Bootstrap, WordPress." />
+<img src="./assets/hero-banner.svg" width="100%" alt="Muhammad Aashir, Computer Science Student and Web Developer" />
 
 **Computer Science student and Web Developer passionate about building modern digital experiences.**
 
 Creating responsive websites, exploring modern frontend technologies, and turning creative ideas into functional digital experiences.
 
-<a href="mailto:aashirdev235@gmail.com"><img src="./assets/btn-email.svg" height="32" alt="Email" /></a>
-<a href="https://www.linkedin.com/in/muhammadaashir2/"><img src="./assets/btn-linkedin.svg" height="32" alt="LinkedIn" /></a>
-<a href="https://github.com/muhammadaashir-dev"><img src="./assets/btn-github.svg" height="32" alt="GitHub" /></a>
-<a href="https://www.novaroxdigital.com/"><img src="./assets/btn-portfolio.svg" height="32" alt="Portfolio" /></a>
+<a href="mailto:aashirdev235@gmail.com"><img src="https://skillicons.dev/icons?i=gmail&theme=dark" height="40" alt="Gmail" title="Email" /></a>&nbsp;
+<a href="https://www.linkedin.com/in/muhammadaashir2/"><img src="https://skillicons.dev/icons?i=linkedin" height="40" alt="LinkedIn" title="LinkedIn" /></a>&nbsp;
+<a href="https://github.com/muhammadaashir-dev"><img src="https://skillicons.dev/icons?i=github&theme=dark" height="40" alt="GitHub" title="GitHub" /></a>
+
+<a href="https://www.novaroxdigital.com/"><img src="https://img.shields.io/badge/Company-NovaroX_Digital-00E5FF?style=for-the-badge&logo=googlechrome&logoColor=00E5FF&labelColor=080D1A" alt="NovaroX Digital company website" /></a>
 
 </div>
 
