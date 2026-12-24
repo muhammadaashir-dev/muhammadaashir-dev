@@ -11,9 +11,9 @@ Computer Science student and Web Developer passionate about building modern digi
 
 </div>
 
-## 👨‍💻 About Me
+##  About Me
 
-Hey there! I'm **Muhammad Aashir** 👋
+Hey there! I'm **Muhammad Aashir** 
 
 I'm a passionate **Web Developer** and a **Computer Science student at The Islamia University of Bahawalpur**.
 
@@ -21,17 +21,17 @@ I specialize in building modern, responsive, and user-friendly websites. I have 
 
 I believe in writing clean code, creating beautiful user interfaces, solving problems, and continuously improving my development skills.
 
-### 🚀 A Little About Me
+###  A Little About Me
 
-- 🎓 Currently pursuing Computer Science at The Islamia University of Bahawalpur.
-- 💻 Professional identity: Web Developer.
-- 🌐 Strong command of HTML, CSS, JavaScript, jQuery, and Bootstrap.
-- ⚡ Interested in WordPress and modern web development.
-- 🎨 Passionate about creating beautiful and responsive user interfaces.
-- 🚀 Always exploring new technologies and improving my development skills.
-- 🤝 Open to collaboration, creative ideas, and exciting development opportunities.
+-  Currently pursuing Computer Science at The Islamia University of Bahawalpur.
+-  Professional identity: Web Developer.
+-  Strong command of HTML, CSS, JavaScript, jQuery, and Bootstrap.
+-  Interested in WordPress and modern web development.
+-  Passionate about creating beautiful and responsive user interfaces.
+-  Always exploring new technologies and improving my development skills.
+-  Open to collaboration, creative ideas, and exciting development opportunities.
 
-### 💻 My Development Philosophy
+###  My Development Philosophy
 
 I believe great websites are built with creativity, clean code, attention to detail, and a user-first mindset.
 
@@ -45,11 +45,11 @@ My goal is to turn ideas into meaningful digital experiences while continuously 
 
 | Service | What it means |
 | :--- | :--- |
-| 🖥️ **Frontend Web Development** | Interfaces built with HTML5, CSS3, JavaScript and jQuery |
-| 📱 **Responsive Website Development** | Layouts that adapt cleanly to phones, tablets and desktops |
-| 🧩 **WordPress Development** | Websites on WordPress that are easy to manage and update |
-| 🎨 **Modern UI Development** | Clean, consistent, user-first interface design in code |
-| ✨ **Creative Digital Experiences** | Turning ideas into functional, visually appealing products |
+|  **Frontend Web Development** | Interfaces built with HTML5, CSS3, JavaScript and jQuery |
+|  **Responsive Website Development** | Layouts that adapt cleanly to phones, tablets and desktops |
+|  **WordPress Development** | Websites on WordPress that are easy to manage and update |
+|  **Modern UI Development** | Clean, consistent, user-first interface design in code |
+|  **Creative Digital Experiences** | Turning ideas into functional, visually appealing products |
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
@@ -82,7 +82,7 @@ My goal is to turn ideas into meaningful digital experiences while continuously 
 
 <div align="center">
 
-**🛠️ The showcase is being curated.**
+** The showcase is being curated.**
 
 Selected projects will be added here, each with its source code and a short story of how it was built.
 
