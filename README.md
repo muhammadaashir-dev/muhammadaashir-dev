@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero-banner.svg" width="100%"  font-size="76" alt="Muhammad Aashir, Computer Science Student and Web Developer" />
+<img src="./assets/hero-banner.svg" width="100%"  font-size="76" font-weight="700 alt="Muhammad Aashir, Computer Science Student and Web Developer" />
 
 Computer Science student and Web Developer passionate about building modern digital experiences.
 
